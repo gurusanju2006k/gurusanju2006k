@@ -1,4 +1,31 @@
-## Hi there 👋
+# Hi 👋, I'm Guru Kiran
+
+### AI & ML Enthusiast | Python Developer
+
+🚀 Building Computer Vision & Django Applications
+
+🎓 Diploma in Computer Science Engineering
+
+🌱 Currently Learning:
+
+* APIs
+* SQL
+* Data Structures & Algorithms
+
+💡 Interested In:
+
+* Artificial Intelligence
+* Machine Learning
+* Computer Vision
+* Web Development
+
+🔥 Featured Projects:
+
+* Automatic Number Plate Recognition (ANPR)
+* ME-CFS Project
+
+📍 Bangalore, India
+
 
 <!--
 **gurusanju2006k/gurusanju2006k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
